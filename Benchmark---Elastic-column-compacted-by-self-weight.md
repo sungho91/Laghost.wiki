@@ -109,3 +109,6 @@ $$
 \end{split}
 \end{equation}
 $$
+
+## Comparison with LHOGS solution
+[See the benchmark notebook](https://github.com/sungho91/Laghos/blob/master/benchmarks/elastic_column/benchmark_elastic_column.ipynb)
