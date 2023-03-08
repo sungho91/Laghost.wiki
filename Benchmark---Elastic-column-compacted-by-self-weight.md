@@ -32,7 +32,7 @@ $$
 \end{split}
 $$
 
-### Solution for $\varepsilon_{yy}$
+### Solution for strain 
 
 From the second equation for the momentum balance,
 
@@ -77,7 +77,7 @@ $$
 \end{equation}
 $$
 
-### Solution for $\sigma_{yy}$ and $\rho$
+### Solution for stress and density
 
 $$
 \begin{equation}
@@ -91,7 +91,7 @@ $$
 \end{equation}
 $$
 
-### Solution for $u_{y}$
+### Solution for displacement
 
 $$
 \begin{equation}
