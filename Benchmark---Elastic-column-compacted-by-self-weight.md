@@ -54,7 +54,8 @@ $$
 \end{equation}
 $$
 
-Appling the boundary condition that $\sigma_{yy} = 0$ at $y=H$, we know $\varepsilon_{yy} = 0$ at $y=H$, too. So, we get
+Appling the boundary condition that $\sigma_{yy} = 0$ at $y=H$, we know $\varepsilon_{yy} = 0$ at $y=H$, too. 
+So, we get
 
 $$
 \begin{equation}
@@ -73,5 +74,38 @@ Finally, using the condition that $-1 < \varepsilon_{yy} < 0$ at $y=0$, we get
 $$
 \begin{equation}
  \varepsilon_{yy} = -1 + \sqrt{1-2M(H-y)} = -1 + \sqrt{1-\frac{2\rho_{0}g}{\lambda+2\mu}(H-y)}.
+\end{equation}
+$$
+
+### Solution for $\sigma_{yy}$ and $\rho$
+
+$$
+\begin{equation}
+  \sigma_{yy} = (\lambda + 2\mu)\varepsilon_{yy} 
+\end{equation}
+$$
+
+$$
+\begin{equation}
+  \rho(y) = \frac{\rho_{0}}{1+\varepsilon_{yy}} 
+\end{equation}
+$$
+
+### Solution for $u_{y}$
+
+$$
+\begin{equation}
+  \varepsilon_{yy} = \ln \left( 1+ \frac{du_{y}}{dy}\right) = -1 + \sqrt{1-2M(H-y)}.
+\end{equation}
+$$
+
+Solving this ODE, we get
+
+$$
+\begin{equation}
+\begin{split}
+  u_{y}(y) = -y &+ \frac{1}{M} \Big[ \Big(-1 + \sqrt{1-2M(H-y)}\Big) e^{-1+\sqrt{1-2M(H-y)}} \\
+  &- \Big( -1 + \sqrt{1-2MH} \Big) e^{-1+\sqrt{1-2MH}} \Big].
+\end{split}
 \end{equation}
 $$
