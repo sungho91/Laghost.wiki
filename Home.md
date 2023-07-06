@@ -9,4 +9,4 @@ More information on the on-going and completed tasks can be found in the followi
 1. Linear elasticity implementation
 2. Dynamic relaxation
 3. Mass scaling
-4. [Some benchmarks](https://github.com/sungho91/Laghos/wiki/Benchmark---Elastic-column-compacted-by-self-weight)
+4. [Some benchmarks](https://github.com/sungho91/Laghos/wiki/Benchmarks)
