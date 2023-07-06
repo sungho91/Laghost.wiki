@@ -1,6 +1,6 @@
-Welcome to the LHOGS (sounding 'logs', meaning Lagrangian High-Order Geodynamic Solver) wiki!
+Welcome to the LAGHOST (sounding 'la-ghost', meaning LAGrangian High-Order Solver for Tectonics) wiki!
 
-LHOGS is a derivation from [Laghos](https://github.com/CEED/Laghos).
+LAGHOST is a derivation from [Laghos](https://github.com/CEED/Laghos).
 For versatility and capability to solve geodynamic problems quasistatically, we have added solid constitutive models based on (compressible) linear elasticity, dynamic relaxation and mass scaling.
 
 This wiki will be updated as progress is made.
