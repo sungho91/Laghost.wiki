@@ -1,2 +1,2 @@
-1. Elastic column compacted by self weight
-2. Elasto-plastic oedometer test
+1. [Elastic column compacted by self weight](https://github.com/sungho91/Laghos/wiki/Benchmark---Elastic-column-compacted-by-self-weight)
+2. [Elasto-plastic oedometer test](https://github.com/sungho91/Laghos/wiki/Benchmark-Mohr-Coulomb-(MC)-plastic-material-compressed-by-a-constant-velocity)
