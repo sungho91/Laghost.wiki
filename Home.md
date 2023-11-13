@@ -7,6 +7,15 @@ This wiki will be updated as progress is made.
 
 More information on the on-going and completed tasks can be found in the following pages:
 1. Linear elasticity implementation
-2. Dynamic relaxation
-3. Mass scaling
-4. [Some benchmarks](https://github.com/sungho91/Laghos/wiki/Benchmarks)
+2. Body force
+3. Dynamic Relaxation
+4. Mass scaling
+5. Adaptive time stepping
+6. Rate-independent Plasticity (Mohr-Coulomb)
+7. Rate-dependent Plasticity (Mohr-Coulomb and Duvaut-Lions viscoplasticity)
+8. Remeshing (Target-matrix Optimization Paradigm)
+9. Remapping of H1 (GSLIB)
+10. Remmaping of L2 (REMHOS)
+11. Surface diffusion (subdomain approach)
+12. Input file system (Boost library)
+13. [Some benchmarks](https://github.com/sungho91/Laghos/wiki/Benchmarks)
