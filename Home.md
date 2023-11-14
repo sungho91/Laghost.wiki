@@ -13,9 +13,9 @@ More information on the on-going and completed tasks can be found in the followi
 5. Adaptive time stepping
 6. Rate-independent Plasticity (Mohr-Coulomb)
 7. Rate-dependent Plasticity (Mohr-Coulomb and Duvaut-Lions viscoplasticity)
-8. Remeshing (Target-matrix Optimization Paradigm)
-9. Remapping of H1 (GSLIB)
-10. Remmaping of L2 (REMHOS)
+8. Remeshing (Target-matrix Optimization Paradigm, [TMOP](https://epubs.siam.org/doi/abs/10.1137/18M1167206))
+9. Remapping of H1 ([GSLIB](https://mfem.org/howto/findpts/))
+10. Remmaping of L2 ([REMHOS](https://github.com/CEED/Remhos))
 11. Surface diffusion (subdomain approach)
 12. Input file system (Boost library)
 13. [Some benchmarks](https://github.com/sungho91/Laghos/wiki/Benchmarks)
